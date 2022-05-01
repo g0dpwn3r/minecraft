@@ -13,7 +13,7 @@ minecraft:
   port: 30565
 
 volume:
-  storage: 3Gi
+  storage: 25Gi
   path: '/mnt/hdd/minecraft' # Path to wherever you want to save your worldfile
 
 resources:
